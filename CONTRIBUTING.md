@@ -34,7 +34,7 @@ Assign yourself to an issue with the label `ready`. To give it to Clyde, assign 
 
 ## 3. Open a pull request
 
-Open it as a draft, fill in the template and link the issue with `Closes #`. Keep it a draft while you work. To put it on hold later, convert it back to a draft.
+Open it as a draft, fill in the template and link the issue with `Closes #`. Keep it a draft while you work. The team reviews and tests its own work while it is a draft. To put it on hold later, convert it back to a draft.
 
 ## 4. Review
 
@@ -53,10 +53,6 @@ Open it as a draft, fill in the template and link the issue with `Closes #`. Kee
 - Every box in the checklist is ticked or has a reason next to it, and the pull request says what was not tested.
 
 An approved pull request can be merged. A merge does not release anything: a release is a separate decision. Versions have three numbers: `MAJOR.MINOR.PATCH`.
-
-## Commits
-
-Clyde commits as Clyde. If you ask Clyde for work and want the commits in your own name, say so in the request. Clyde still opens the pull request, so that you can approve it.
 
 ## Ideas for later
 
