@@ -1,46 +1,59 @@
 # How we work
 
-## Issues
+Work starts with an issue and ends with a merged pull request:
 
-Use a form: **Feature**, **Bug** or **Task**. One subject for each issue. An issue is ready to build when "Done when" is filled in.
+**Issue → Ready → Draft → Review → Approved → Merged**
 
-## What the state of a pull request means
+Clyde works with us on GitHub as `clydebytes-clyde`.
 
-| On GitHub | Meaning |
-|---|---|
-| Draft | Not ready, or on hold. It cannot be merged. |
-| Ready for review, with a reviewer requested | The reviewer can start. |
-| Changes requested | The author, or the person assigned, makes the changes. |
-| Approved | It can be merged. |
-| Assignee | The person whose turn it is. |
+| Stage | On GitHub | Meaning |
+|---|---|---|
+| Issue | Open issue | Something to fix, add or do. It may still need detail. |
+| Ready | Issue with the label `ready` | The "Ready when" list is complete. Work can start. |
+| Draft | Draft pull request, linked to the issue | In progress, or on hold. It cannot be merged. |
+| Review | Pull request marked ready, with a reviewer requested | The reviewer can start. |
+| Changes requested | The reviewer's answer on the pull request | The author, or the person assigned, makes the changes. |
+| Approved | The reviewer's answer on the pull request | It can be merged. |
 
-To put a pull request on hold, convert it back to a draft.
+The assignees are the people whose turn it is, on an issue and on a pull request.
 
-## Steps
+## 1. Start with an issue
 
-1. **Open** a pull request and fill in the template. Link the issue with `Closes #`. Keep it a draft until it is ready.
-2. **Request a review.** Mark it ready and choose a reviewer. `clydebytes-clyde` is the shared team account, and a review can always be requested from it.
-3. **Review.** Comments go on the lines they are about. Points that must change come first and start with "Blocking". Small fixes are suggestions that can be committed with one click.
-4. **Make the changes.** The author makes them, or assigns somebody else. Add new commits and do not rewrite the history, so each change can be followed. Whoever fixes a point replies with the commit and resolves the conversation.
-5. **Ask again.** Use the "Re-request review" icon next to the reviewer's name.
-6. **Merge** after approval, when the checks are green.
+Every change has an issue. Search for an existing one first. If there is none, open one with a form: **Feature**, **Bug** or **Task**. Keep one subject to each issue.
 
-## Who approves
+An issue has two lists:
+
+- **Ready when:** what we need to know before work starts. When every box is ticked, add the label `ready`. Remove the label if a question opens again.
+- **Done when:** what must be true before the issue can close. The review checks the work against this list.
+
+A very small change to documents can go straight to a pull request.
+
+## 2. Pick it up
+
+Assign yourself to an issue with the label `ready`. To give it to Clyde, assign Clyde. If an assigned issue is not ready, complete its "Ready when" list first.
+
+## 3. Open a pull request
+
+Open it as a draft, fill in the template and link the issue with `Closes #`. Keep it a draft while you work. The team reviews and tests its own work while it is a draft. To put it on hold later, convert it back to a draft.
+
+## 4. Review
+
+1. **Ask.** Mark the pull request ready and choose one or more people under Reviewers. To ask Clyde, choose Clyde. One approval is enough, unless the pull request says otherwise.
+2. **Comment.** Comments go on the lines they are about. Points that must change come first and start with "Blocking". Small fixes are suggestions that can be committed with one click.
+3. **Change.** The author makes the changes, or assigns somebody else. To hand them to Clyde, assign Clyde. Add new commits and do not rewrite the history, so each change can be followed. Whoever fixes a point replies with the commit and resolves the conversation.
+4. **Ask again.** Use the "Re-request review" icon next to the reviewer's name.
+
+## 5. Approve and merge
 
 - Nobody approves their own work.
-- Work from the team account is reviewed and tested by the team first. An organisation owner then approves it.
-- The team account approves other work only after the code review and the app test have both passed on the latest commit.
+- Work produced by Clyde is reviewed and tested within the team first. It then needs the approval of a code owner or an organisation owner.
+- Clyde reviews pull requests opened by others, and approves them only after all tests pass on the latest commit.
 - A new commit after an approval needs a new approval.
 - A change to documents only needs no app test.
+- Every box in the checklist is ticked or has a reason next to it, and the pull request says what was not tested.
 
-## Checklist
-
-Before the merge, every box is ticked or has a reason next to it. List what was not tested.
+An approved pull request can be merged. A merge does not release anything: a release is a separate decision. Versions have three numbers: `MAJOR.MINOR.PATCH`.
 
 ## Ideas for later
 
 An idea or a fault that the pull request does not need becomes an issue with the label `from review`, linked from the pull request. It does not hold up the merge.
-
-## Releases
-
-A merge does not release anything. A release is a separate decision. Versions have three numbers: `MAJOR.MINOR.PATCH`.

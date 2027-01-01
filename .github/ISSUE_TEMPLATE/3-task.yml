@@ -12,6 +12,15 @@ body:
     id: why
     attributes:
       label: Why
+  - type: checkboxes
+    id: ready
+    attributes:
+      label: Ready when
+      description: Tick what is settled. When every box is ticked, add the label "ready" and work can start.
+      options:
+        - label: What to do is clear
+        - label: Each point in the next list can be checked
+        - label: Nothing it depends on is still open
   - type: textarea
     id: done
     attributes:

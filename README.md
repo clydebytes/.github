@@ -4,7 +4,7 @@ Shared templates, and how we handle pull requests. GitHub uses them in every Cly
 
 | File | Use |
 |---|---|
-| [CONTRIBUTING.md](CONTRIBUTING.md) | How we work on issues and pull requests |
+| [CONTRIBUTING.md](CONTRIBUTING.md) | How we work, from an issue to a merge |
 | [Pull request template](.github/pull_request_template.md) | The text a new pull request starts with |
 | [Issue forms](.github/ISSUE_TEMPLATE) | Feature, bug and task |
 | [SUPPORT.md](SUPPORT.md) | Where to get help with an app |
