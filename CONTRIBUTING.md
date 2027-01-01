@@ -54,6 +54,10 @@ Open it as a draft, fill in the template and link the issue with `Closes #`. Kee
 
 An approved pull request can be merged. A merge does not release anything: a release is a separate decision. Versions have three numbers: `MAJOR.MINOR.PATCH`.
 
+## Commits
+
+Clyde commits as Clyde. If you ask Clyde for work and want the commits in your own name, say so in the request. Clyde still opens the pull request, so that you can approve it.
+
 ## Ideas for later
 
 An idea or a fault that the pull request does not need becomes an issue with the label `from review`, linked from the pull request. It does not hold up the merge.
