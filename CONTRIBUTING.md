@@ -18,7 +18,7 @@ To put a pull request on hold, convert it back to a draft.
 
 ## Steps
 
-1. **Open** a pull request and fill in the template. Link the issue with `Closes #`. Keep it a draft until it is ready.
+1. **Open** a pull request and fill in the template. Link the issue with `Closes #`. Keep it a draft until it is ready. The team reviews and tests its own work while it is a draft.
 2. **Request a review.** Mark it ready and choose a reviewer. `clydebytes-clyde` is the shared team account, and a review can always be requested from it.
 3. **Review.** Comments go on the lines they are about. Points that must change come first and start with "Blocking". Small fixes are suggestions that can be committed with one click.
 4. **Make the changes.** The author makes them, or assigns somebody else. Add new commits and do not rewrite the history, so each change can be followed. Whoever fixes a point replies with the commit and resolves the conversation.
