@@ -67,3 +67,22 @@ body:
     id: pictures
     attributes:
       label: Pictures or a recording
+  - type: checkboxes
+    id: ready
+    attributes:
+      label: Ready when
+      description: Tick what is settled. When every box is ticked, add the label "ready" and work can start.
+      options:
+        - label: Somebody else can repeat it, or there is a recording or a log
+        - label: The version and the device are known
+        - label: What should happen is agreed
+        - label: Nothing it depends on is still open
+  - type: textarea
+    id: done
+    attributes:
+      label: Done when
+      value: |
+        - [ ] The steps above give the right result
+        - [ ] A test covers it, or there is a reason why not
+    validations:
+      required: true

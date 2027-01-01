@@ -16,11 +16,22 @@ body:
       label: What to do
     validations:
       required: true
+  - type: checkboxes
+    id: ready
+    attributes:
+      label: Ready when
+      description: Tick what is settled. When every box is ticked, add the label "ready" and work can start.
+      options:
+        - label: The problem is clear
+        - label: We agree on what to do
+        - label: The design is linked, or none is needed
+        - label: 'Each point in "Done when" can be checked'
+        - label: Nothing it depends on is still open
   - type: textarea
     id: done
     attributes:
       label: Done when
-      description: What must be true before this can close?
+      description: What must be true before this can close? The review checks the work against this list.
       value: "- [ ] "
     validations:
       required: true
