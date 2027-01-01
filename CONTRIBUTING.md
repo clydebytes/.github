@@ -15,7 +15,7 @@ Clyde works with us on GitHub as `clydebytes-clyde`.
 | Changes requested | The reviewer's answer on the pull request | The author, or the person assigned, makes the changes. |
 | Approved | The reviewer's answer on the pull request | It can be merged. |
 
-The assignee is the person whose turn it is, on an issue and on a pull request.
+The assignees are the people whose turn it is, on an issue and on a pull request.
 
 ## 1. Start with an issue
 
@@ -38,7 +38,7 @@ Open it as a draft, fill in the template and link the issue with `Closes #`. Kee
 
 ## 4. Review
 
-1. **Ask.** Mark the pull request ready and choose one person under Reviewers. To ask Clyde, choose Clyde.
+1. **Ask.** Mark the pull request ready and choose one or more people under Reviewers. To ask Clyde, choose Clyde. One approval is enough, unless the pull request says otherwise.
 2. **Comment.** Comments go on the lines they are about. Points that must change come first and start with "Blocking". Small fixes are suggestions that can be committed with one click.
 3. **Change.** The author makes the changes, or assigns somebody else. To hand them to Clyde, assign Clyde. Add new commits and do not rewrite the history, so each change can be followed. Whoever fixes a point replies with the commit and resolves the conversation.
 4. **Ask again.** Use the "Re-request review" icon next to the reviewer's name.
